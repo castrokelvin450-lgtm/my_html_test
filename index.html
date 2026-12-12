@@ -1,29 +1,28 @@
 <!DOCTYPE html>
-
 <html>
-
 <head>
-    <title>geometry dash</title>
+  <title>My First Game</title>
 </head>
-<body>
-    <!-- this is a comment -->
-    <h1>2.3 when???</h1>
-    <hr>
-    <h1>i like geometry dash</h1>
-    <h2>i like geometry dash</h2>
-    <h3>i like geometry dash</h3>
-    <h4>i like geometry dash</h4>
-    <h5>i like geometry dash</h5>
-    <h6>i likpe geometry dash</h6>
-    <a href="https://www.youtube.com/" target="_blank" title="geometry dash">
-        Youtube
-    </a>
-    <br>
-    <a href="thing.html" target="_blank"  title="thing">
-        thing
-    </a>
-    <br>
-    <img src="/images/cube_4.png">
-</body>
 
+<body style="background:#222; color:white; text-align:center;">
+
+  <h1>🎮 My First Game</h1>
+  <h2 id="score">Score: 0</h2>
+
+  <button onclick="addPoint()">
+    Click Me!
+  </button>
+
+  <script>
+    let score = 0;
+
+    function addPoint() {
+      score = score + 1;
+
+      document.getElementById("score").innerText =
+        "Score: " + score;
+    }
+  </script>
+
+</body>
 </html>
