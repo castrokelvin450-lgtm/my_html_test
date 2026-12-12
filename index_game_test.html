@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Game</title>
+</head>
+
+<body style="background:#222; color:white; text-align:center;">
+
+  <h1>🎮 My First Game</h1>
+  <h2 id="score">Score: 0</h2>
+
+  <button onclick="addPoint()">
+    Click Me!
+  </button>
+
+  <script>
+    let score = 0;
+
+    function addPoint() {
+      score = score + 1;
+
+      document.getElementById("score").innerText =
+        "Score: " + score;
+    }
+  </script>
+
+</body>
+</html>
